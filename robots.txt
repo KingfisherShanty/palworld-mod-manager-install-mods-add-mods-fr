@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kingfishershanty.github.io/palworld-mod-manager-install-mods-add-mods-fr/sitemap.xml
